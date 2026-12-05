@@ -1,1 +1,28 @@
 .env
+.env.*
+!.env.example
+.azure/
+.azd/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Node.js
+node_modules/
+
+# Local state and logs
+*.log
+.DS_Store
