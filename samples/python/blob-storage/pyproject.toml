@@ -1,0 +1,22 @@
+[project]
+name = "azure-template-blob-storage-sample"
+version = "0.1.0"
+description = "Read-only Azure Blob Storage sample using Microsoft Entra ID."
+requires-python = ">=3.12"
+dependencies = [
+    "azure-identity>=1.27.1",
+    "azure-storage-blob>=12.31.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,5 @@
+name: azure-poc-template
+infra:
+  provider: bicep
+  path: infra
+  module: main
